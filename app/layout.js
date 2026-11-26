@@ -4,6 +4,7 @@ import SmoothScroll from "@/components/SmoothScroll";
 import { BagProvider } from "@/components/BagProvider";
 import { site } from "@/data/site";
 import "./globals.css";
+import OjdznCredit from "../components/OjdznCredit";
 
 const serif = Instrument_Serif({ subsets: ["latin"], weight: "400", style: ["normal", "italic"], variable: "--font-instrument" });
 const sans = Geist({ subsets: ["latin"], variable: "--font-geist" });
@@ -30,6 +31,7 @@ export default function RootLayout({ children }) {
           <SmoothScroll />
           <Header />
           {children}
+          <OjdznCredit from="oseyi" />
         </BagProvider>
       </body>
     </html>
